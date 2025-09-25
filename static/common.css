@@ -1,0 +1,182 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Poppins", sans-serif;
+        background: #f4f6f9;
+    }
+
+    header {
+        background: #1a1a2e;
+        padding: 15px 40px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 22px;
+        font-weight: 700;
+        color: #fff;
+        letter-spacing: 1px;
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 25px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        font-size: 16px;
+        color: #ddd;
+        padding: 6px 10px;
+        border-radius: 6px;
+        transition: all 0.3s ease;
+        position: relative;
+    }
+
+    nav ul li a:hover {
+        color: #fff;
+        background: #0f3460;
+    }
+
+    nav ul li a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -4px;
+        width: 0%;
+        height: 2px;
+        background: #e94560;
+        transition: width 0.3s ease;
+    }
+
+    nav ul li a:hover::after {
+        width: 100%;
+    }
+
+    /* Register & Login */
+    .register_login {
+        display: flex;
+        gap: 15px;
+    }
+
+    .register_login a {
+        text-decoration: none;
+        padding: 8px 16px;
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+    }
+
+    .register_login a:first-child {
+        background: #e94560;
+        color: #fff;
+    }
+
+    .register_login a:first-child:hover {
+        background: #d62846;
+    }
+
+    .register_login a:last-child {
+        background: transparent;
+        border: 2px solid #e94560;
+        color: #e94560;
+    }
+
+    .register_login a:last-child:hover {
+        background: #e94560;
+        color: #fff;
+    }
+
+
+    /* Register - Login */
+
+    .auth-container {
+        background: #fff;
+        padding: 40px 30px;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        width: 350px;
+        text-align: center;
+    }
+
+    .auth-container h2 {
+        margin-bottom: 20px;
+        color: #1a1a2e;
+    }
+
+    .auth-container form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .auth-container input {
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    .auth-container input:focus {
+        border-color: #e94560;
+        box-shadow: 0 0 5px rgba(233, 69, 96, 0.5);
+    }
+
+    .auth-container button {
+        padding: 12px;
+        background: #e94560;
+        border: none;
+        border-radius: 8px;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    .auth-container button:hover {
+        background: #d62846;
+    }
+
+    .auth-container p {
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    .auth-container a {
+        color: #e94560;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    .auth-container a:hover {
+        text-decoration: underline;
+    }
+
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        nav ul {
+            display: none;
+        }
+
+        .register_login {
+            display: none;
+        }
+    }
