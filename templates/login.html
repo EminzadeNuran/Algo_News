@@ -1,3 +1,4 @@
+{% extends 'layout.html' %}
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
@@ -5,9 +6,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Login - Algo News</title>
-  <link rel="stylesheet" href="{% static 'common.css' %}">
+  <link rel="stylesheet" href="{% static 'login.css' %}">
 </head>
 <body>
+  {% block content%}
   <div class="auth-container">
     <h2>Login</h2>
     <form method="post">
@@ -18,5 +20,6 @@
     </form>
     <p>Don’t have an account? <a href="/register/">Register</a></p>
   </div>
+  {% endblock %}
 </body>
 </html>

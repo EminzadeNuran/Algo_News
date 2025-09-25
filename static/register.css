@@ -1,0 +1,82 @@
+
+/* Auth Form Styles */
+.auth-container {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    margin-top: 40px;
+}
+
+.auth-container h2 {
+    margin-bottom: 20px;
+    color: #1a1a2e;
+    text-align: center;
+}
+
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.auth-container input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.auth-container input:focus {
+    border-color: #e94560;
+    box-shadow: 0 0 5px rgba(233, 69, 96, 0.5);
+}
+
+.auth-container button {
+    padding: 12px;
+    background: #e94560;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.auth-container button:hover {
+    background: #d62846;
+}
+
+.auth-container p {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.auth-container a {
+    color: #e94560;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav ul,
+    .register_login {
+        display: none;
+    }
+
+    header {
+        padding: 15px 20px;
+    }
+}
